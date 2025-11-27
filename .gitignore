@@ -1,0 +1,67 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# -------------------------- 编译产物（核心忽略）--------------------------
+# Java 编译生成的字节码文件
+*.class
+*.jar
+*.war
+*.ear
+*.jmod
+*.jnilib
+*.so
+*.dylib
+*.dll
+
+# 编译输出目录（Maven/Gradle 默认）
+target/
+build/
+out/
+bin/
+classes/
+dist/
+deploy/
+
+# -------------------------- 依赖/缓存文件 --------------------------
+# Maven 依赖缓存
+.m2/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# -------------------------- IDE 配置文件（避免团队冲突）--------------------------
+# IntelliJ IDEA (IDEA/Android Studio)
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+
+# -------------------------- IntelliJ IDEA 配置（精准忽略）--------------------------
+# 忽略本地个性化配置（核心！不提交）
+.idea/*.iws
+.idea/*.iml
+.idea/*.ipr
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+.idea/inspectionProfiles/  # 本地代码检查配置
+.idea/caches/  # 缓存文件
+.idea/logs/    # 日志文件
+.idea/modules.xml  # 本地模块配置（若团队用统一模块结构，可取消忽略）
+.idea/jdk.table.xml  # 本地 JDK 配置
+.idea/libraries/  # 本地依赖库配置（Maven/Gradle 项目无需提交，会自动同步）
+
+# 保留项目级共享配置（需要提交到 Git）
+!.idea/  # 先允许 .idea/ 文件夹被跟踪
+!.idea/codeStyles/  # 代码格式化规则（团队统一）
+!.idea/editorconfig  # 编辑器格式规范（如缩进、编码）
+!.idea/fileTemplates/  # 文件模板（如新建 .java 文件的默认内容）
+!.idea/gitignore  # IDEA 自带的忽略规则（若团队统一）
+!.idea/misc.xml  # 项目基础配置（如编码格式 UTF-8）
+!.idea/vcs.xml  # 版本控制配置（如 Git 关联）
